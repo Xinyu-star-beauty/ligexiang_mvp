@@ -1,0 +1,22 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local assistant state
+.workbuddy/
+.codex/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Operating system metadata
+Thumbs.db
+Desktop.ini
+.DS_Store

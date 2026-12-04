@@ -1,0 +1,2 @@
+﻿patient,dist_mm,ref_scan,ref_n_vertices,ref_area_mm2,ref_L,ref_a,ref_b,ref_S,ref_hex,tgt_scan,tgt_n_vertices,tgt_area_mm2,tgt_L,tgt_a,tgt_b,tgt_S,tgt_hex,da_star,dE00
+S1,0.8,ref_gingiva,480,54.0,59.13630645106777,32.32200750765708,8.66484616082875,0.4081556185499016,#C87881,target_offset3mm,440,61.13,55.35306061789858,47.708933043519274,20.743239718046492,0.5729655625220875,#D65E63,15.386925535862197,8.174

@@ -1,0 +1,3 @@
+﻿patient,scan,tooth,n_vertices,area_mm2,L_mean,a_mean,b_mean,L_sd,a_sd,b_sd,S_mean,V_mean,hex
+S1,synth_upper,11,560,23.46,68.92,26.323,10.728,0.0,0.0,0.0,0.318,0.863,#DC9696
+S1,synth_upper,21,550,23.04,52.212,43.836,21.583,0.0,0.0,0.0,0.55,0.784,#C85A5A
