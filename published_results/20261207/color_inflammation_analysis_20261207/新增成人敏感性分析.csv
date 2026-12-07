@@ -1,0 +1,5 @@
+scenario,metric,n_patients,spearman_rho,p_exact_two_sided,p_Holm_4_metrics
+equal_tooth_weight,L,9,-0.25210974204480535,0.5107804232804233,1
+equal_tooth_weight,a,9,0.21849510977216466,0.5712081128747796,1
+equal_tooth_weight,b,9,0.13445852909056286,0.7330246913580247,1
+equal_tooth_weight,S,9,0.42018290340800896,0.2601851851851852,1

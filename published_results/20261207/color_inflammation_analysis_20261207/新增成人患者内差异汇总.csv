@@ -1,0 +1,5 @@
+metric,n_patients,mean_positive_minus_negative,p_signflip_two_sided,p_Holm_4_metrics
+L,7,-0.9095329182337285,0.40625,1
+a,7,0.046372437300109634,1.0,1
+b,7,-1.5436400206448901,0.078125,0.3125
+S,7,-0.002740012941839303,0.890625,1

@@ -1,0 +1,5 @@
+metric,informative_patients,mean_paired_difference,p_signflip_two_sided,note,p_Holm_4_metrics
+L,7,-1.8059163528535476,0.171875,exploratory symmetric paired-difference sign-flip; anatomy not adjusted,0.6875
+a,7,1.1009744495312412,0.421875,exploratory symmetric paired-difference sign-flip; anatomy not adjusted,1.0
+b,7,-0.7861094198987553,0.40625,exploratory symmetric paired-difference sign-flip; anatomy not adjusted,1.0
+S,7,0.004442210606799327,0.75,exploratory symmetric paired-difference sign-flip; anatomy not adjusted,1.0

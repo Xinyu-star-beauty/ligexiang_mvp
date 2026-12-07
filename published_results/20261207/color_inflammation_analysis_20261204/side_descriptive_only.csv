@@ -1,0 +1,5 @@
+metric,n_sides,descriptive_rho,n_positive,n_negative,positive_mean,negative_mean,warning
+L,71,-0.27023011695483257,24,47,54.66058350892334,56.765191821731094,descriptive only; no naive independent-site p-value
+a,71,0.06101970382851059,24,47,28.179684769141364,27.600535788154826,descriptive only; no naive independent-site p-value
+b,71,-0.1569078098447415,24,47,21.775994426055444,22.884982998184118,descriptive only; no naive independent-site p-value
+S,71,0.050849753190425485,24,47,0.49145694387440036,0.488619859903622,descriptive only; no naive independent-site p-value
